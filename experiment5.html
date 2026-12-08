@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1 align="center">Student Experiment Form</h1>
+    <hr><br>
+   <form action="#" method="post" align="center">
+        <div>
+            <label for="Full Name" required>Full Name:</label>
+            <input type="text" id="Full Name" name="name" required><span class="imp" style="color: red;">*</span>
+        </div>
+        <br>
+        <label for="Email" required>Email:</label>
+        <input type="email" id="Email" name="email" required><span style="color: red;">*</span><br><br>
+        <label for ="Password">Password: </label>
+        <input type="password" id="Password" name="Password" required>
+        <br><br>
+        <div>
+            <label for="Gender">Gender:</label>
+            <input type="radio" name="Gender" value="male" required> Male
+            <input type="radio" name="Gender" value="female" required> Female
+            <input type="radio" name="Gender" value="other" required> Other
+        </div>
+        <br>
+        <div>
+            <label for="Course">Course:</label>
+        <select name="Course" id="Course" required>
+            <option value="BCA">BCA</option>
+            <option value="BBA">BBA</option>
+            <option value="B.Tech">B.Tech</option>
+            <option value="MCA">MCA</option>
+            <option value="MBA">MBA</option>
+        </select>
+        </div>
+        <br>
+        <div>
+            <label for="Phone" required >Phone No:</label>
+            <input type="tel" id="Phone" name="phone" required>
+        </div>
+        <br>
+        <div>   
+            <label for="Address" required >Address:</label>
+            <br><textarea id="Address" name="Address" rows="4" cols="40" required>
+            </textarea>
+        </div>
+    </form>
+
+    <footer>
+        <p align="center">&copy; 2025 Student Registration Form</p>
+    </footer>
+
+</body>
+</html>
+
+<!-- Here Input is tag and type is an attribute of the input tag -->
