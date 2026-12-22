@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Responsive Product Grid</title>
+
+    <style>
+      body {
+        font-family: Arial, sans-serif;
+        background-color: #f2f2f2;
+        margin: 0;
+        padding: 20px;
+      }
+
+      h1 {
+        text-align: center;
+      }
+
+      .container {
+        display: grid;
+        grid-template-columns: repeat(4, 1fr);
+        gap: 15px;
+      }
+
+      .product {
+        background-color: white;
+        padding: 30px;
+        text-align: center;
+        border-radius: 10px;
+        box-shadow: 0 2px 5px gray;
+      }
+
+      @media screen and (max-width: 768px) {
+        .container {
+          grid-template-columns: repeat(2, 1fr);
+        }
+      }
+
+      @media screen and (max-width: 480px) {
+        .container {
+          grid-template-columns: 1fr;
+        }
+      }
+    </style>
+  </head>
+
+  <body>
+    <h1>Product Grid</h1>
+
+    <div class="container">
+      <div class="product">Laptop</div>
+      <div class="product">Mobile</div>
+      <div class="product">Watch</div>
+      <div class="product">Headphones</div>
+      <div class="product">Keyboard</div>
+      <div class="product">Mouse</div>
+      <div class="product">Speaker</div>
+      <div class="product">Camera</div>
+    </div>
+  </body>
+</html>
